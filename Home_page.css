@@ -1,0 +1,388 @@
+*{
+    margin:0; /* ruang kosong yang mengelilingi elemen HTML*/
+    padding:0; /*ruang di antara batas elemen HTML dan kontennya*/
+    font-family: "Plus Jakarta Sans", sans-serif;/*menentukan jenis font */
+}
+html {
+    scroll-behavior: smooth;
+}
+html::-webkit-scrollbar{
+    width: .5rem;
+    height: 10px;
+}
+html::-webkit-scrollbar-track{
+    background: transparent;
+}
+html::-webkit-scrollbar-thumb{
+    background-color: #0c2f6c;
+    border-radius: 4rem;
+}
+.header {
+    min-height: 100vh; /*mengatur minimal tinggi dari sebuah obyek*/
+    width: 100%;/*mengatur lebar atau tebal*/
+    background-image: url(image/background.png);/* untuk menambahkan gambar latar belakang pada elemen HTML*/
+    background-position: center;/*menentukan gambar latar belakang harus diposisikan dalam suatu elemen*/
+    background-size:cover ;/*mengatur ukuran gambar pada background*/
+    position: relative;/*mengatur ulang posisi suatu elemen dari posisi normalnya*/
+}
+
+nav{
+    display: flex;/*mengatur tata letak*/
+    padding: 1% 5%;/*ruang di antara batas elemen HTML dan kontennya*/
+    justify-content:center;/*letak item akan didistribusikan secara merata*/
+    align-items: center; /*mengatur posisi item di dalam flexbox*/
+
+}
+
+nav img{
+    width:110px ;/*mengatur lebar atau tebal*/
+    margin-left: -20px;
+}
+
+.nav-links{
+    flex:1; /* pengaturan layout, posisi dan tampilan dari suatu konten yang ukurannya belum diketahui*/
+    text-align: right;/*mengatur posisi paragraf*/
+    display: flex ; /*agar home, blog, contag berada di kiri*/
+}
+
+.nav-links ul li{
+    list-style: none; /*untuk menghapus list style bawaan*/
+    display: inline-block;/*memungkinkan elemen untuk diletakkan sejajar dengan elemen lain (seperti inline), namun tetap bisa mengatur lebar dan tinggi */
+    padding: 4px 8px;/*ruang di antara batas elemen HTML dan kontennya*/
+    position: relative ;/*mengatur ulang posisi suatu elemen dari posisi normalnya*/
+}
+
+.nav-links ul li a{
+    color: #ffffff; /*untuk memberikan warna*/
+    text-decoration:none ;/*tidak menggunakan dekorasi */
+    font-size:13px;/*mengatur ukuran dari font*/
+    font-weight: bold;
+}
+
+.nav-links ul li::after{
+    content: '';
+    width: 0%;/*mengatur lebar atau tebal*/
+    height: 2px;/*mengatur tinggi*/
+    background: #ef0404;/*mewarnai bg*/
+    display: block;
+    margin: auto;/* ruang kosong yang mengelilingi elemen HTML*/
+    transition: 0.5s;/*melakukan perubahan visual elemen web secara smooth dan terkontrol*/
+}
+
+.nav-links ul li:hover::after{
+    width: 100%; /*lebar atau tebal*/
+}
+/*--------------------------------------------text box------------------------------------------------*/
+
+.text-box{
+    margin-top: 75px;
+    width: 90%;/*lebar atau tebal*/
+    color: #fff;/*memberi warna*/
+    position: absolute;/*menempatkan elemen pada posisi tertentu di dalam kontainer terdekat atau jendela browser*/
+    top: 50%;
+    left:50%;
+    transform:translate(-50%,-50%) ;/*memindahkan posisi element*/
+    text-align: left;/*mengatur posisi paragraf dan button agar di kiriiii*/
+}
+
+
+.text-box h2{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 47px;/*mengatur ukuran dari font*/
+    color: hsl(29, 100%, 54%);/*memberi warna*/
+}
+
+.text-box h2 span{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #007bff;
+}
+
+.text-box p{
+    margin: 10px 0 40px;/* ruang kosong yang mengelilingi elemen HTML*/
+    font-size: 16px;/*mengatur ukuran dari font*/
+    color: #f4eeee;/*memberi warna*/
+}
+
+
+
+
+
+
+
+
+
+
+/*------------------------------------------about_us------------------------------------------*/
+.tulisan{
+   text-align: center;
+  font-size: 40px;
+  color: black;  
+  padding: 1rem;
+  margin: 2rem 0; 
+  background: rgba(0, 102, 255, 0.05);
+}
+
+.tulisan span {
+    color: hsl(14, 61%, 46%);
+}
+/*-----------------------------tulisn nya -----------------*/
+.about .row{
+    display: flex;
+    align-items: center;
+    gap:20px;
+    flex-wrap: wrap;
+    padding:20px 0;
+    padding-bottom: 30px;
+} 
+
+ .about .row .image-about{
+    flex: 1 1 20rem;
+    position: relative;
+    
+} 
+
+.about .row .image-about img{
+    width:80%;
+    border: 1rem solid#ffffff;
+    border-radius: .5rem;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+    margin-left: 3rem;
+}
+
+.about .row .content{
+    flex:1 1 20rem;
+}
+
+.about .row .content h3{
+    font-size: 2rem;
+    color: #333;
+}
+
+.about .row .content p{
+    font-size: 1rem;
+    color: #999;
+    padding: 1rem 0;
+    line-height: 1.5rem;
+}
+/*--------------------------------------------galery-----------------------------------------------*/
+
+.container-galery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Membuat 3 kolom */
+    gap: 5px; /* Jarak antar gambar */
+    margin: 50px;
+}
+
+.box {
+    padding: 10px;
+}
+
+.box img {
+    width: 95%;
+    border-radius: 20px;
+    cursor: zoom-in;
+    transition: 0.3s ease;
+}
+
+.box img:hover {
+    transform: scale(1.1);
+}
+
+/*-------------------regis-------------------*/
+.regis{
+    margin: 100px auto;
+    width: 80%;
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(image/regis.png);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.regis h1{
+    font-size: 27px;
+    color: #c75325;
+    margin-bottom: 40px;
+    padding: 0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+.regis span{
+    font-size: 40px;
+    color:#efefef;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.btn{
+    display: inline-block;
+    text-decoration: none;
+    color: #c75325;
+    font-weight: bold;
+    border: 1px solid #fff;
+    padding: 15px 34px;
+    font-size: 13px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+    border-radius: 50px;
+}
+
+.btn:hover{
+    border: 1px solid #f44;
+    background: #f4eeee;
+    transition: none;
+}
+
+/*-----------------------------------------------penjemputan------------------------*/
+.penjemputan{
+    width:auto;/*mengatur lebar atau tebal*/
+    margin: 10px;/* ruang kosong yang mengelilingi elemen HTML*/
+    display: flex;/*mengatur tata letak*/
+    justify-content: center;
+    align-items: center; /* Menambahkan align-items */
+    background-color: #fff;
+    gap : 10px;
+}
+
+.penjemputan-form{
+    width: 100%;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 50px;
+}
+
+.flex-container {
+    display: flex;
+    gap: 50px; /* Memberikan jarak antara Email dan Telepon */
+}
+
+.flex-item {
+    flex: 1; /* Membuat item mengambil lebar yang sama */
+}
+
+.penjemputan-gambar{
+    width: 100%;
+    padding: 20px;
+    text-align: center; /* Untuk memastikan gambar berada di tengah */
+}
+
+label{
+    color: #222;/*memberi warna*/
+    font-size: 17px;/*mengatur ukuran dari font*/
+    display: block;
+    margin-top: 10px;/*mengatur jarak di bagian atas elemen*/
+    margin-bottom: 3px;/*mengatur jarak di bagian bawah elemen*/
+}
+
+form input,form textarea{
+    width: 100%;/*mengatur lebar atau tebal*/
+    padding: 10px;/*ruang di antara batas elemen HTML dan kontennya*/
+    border-radius: 5px;/*mengubah bentuk sudut elemen HTML jadi melengkung*/
+    border: none;
+    outline: none;
+    background-color: #ebebeb;/*memberikan warna pada background*/
+    
+}
+
+.penjemputan-gambar img{
+    width: 350px;
+    height: 350px;
+    margin: auto;
+}
+
+form button{
+    font-size: 17px;/*mengatur ukuran dari font*/
+    background-color: hsl(14, 61%, 46%);/*memberikan warna pada background*/
+    color: #f5f5f5;/*memberi warna*/
+    border: none;
+    border-radius: 5px;/*mengubah bentuk sudut elemen HTML jadi melengkung*/
+    padding: 10px 20px;/*ruang di antara batas elemen HTML dan kontennya*/
+    margin-top: 15px;/*mengatur jarak di bagian atas elemen*/
+}
+
+form button:hover{
+    cursor: pointer;/*membuat elemen button menjadi pointer ketika di hover*/
+}
+
+/*----------------------footer--------------*/
+footer {
+    background-color: #0c2f6c;
+    padding: 20px 0;
+  
+}
+
+.container-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.footer-kontak {
+    
+    margin-top: 40px;
+    color: #fff;
+}
+
+.footer-kontak h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: #fdfdfd;
+}
+.footer-kontak h3 span{
+    color: hsl(28, 80%, 50%);
+}
+
+.footer-kontak i{
+   margin: 10px 15px;
+   background-color: #33383b;
+   font-size: 20px;
+   width: 35px;
+   height: 35px;
+   border-radius: 50%;
+   line-height: 38px;
+   vertical-align: middle;
+   text-align: center;
+}
+
+.footer-kontak p {
+    margin: 5px 0;
+    display: inline-block;
+}
+
+.footer-right iframe {
+    border-radius: 5px;
+}
+.footer-right {
+    margin-top: 40px;
+}
+
+.footer-center{
+    color: #fff;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.footer-center h2{
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #fdfdfd;
+}
+.footer-center h2 span{
+    color: hsl(28, 80%, 50%);
+}
+
+
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 14px;
+    color: #ffffff;
+    border-top: 1px solid #ddd;
+    margin-top: 20px;
+}
